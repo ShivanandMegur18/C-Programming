@@ -8,7 +8,7 @@
 
 //     int num[numSize];
 
-//     printf("Enter the elements:\n");
+//     printf("Enter the element:\n");
 //     for(int i = 0; i < numSize; i++) {
 //         scanf("%d", &num[i]);
 //     }

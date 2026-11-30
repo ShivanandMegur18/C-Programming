@@ -4,7 +4,7 @@ typedef enum {S0, S1, S2} State;
 
 int main() {
     State current = S0;
-    char input[] = "110101";  // Example input stream, the sequence is 110101
+    char input[] = "110101";  //Example input stream, The sequence is 110101
     int i;
 
     printf("Mealy Machine Output:\n");

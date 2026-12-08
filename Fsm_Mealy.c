@@ -25,7 +25,7 @@ int main() {
                 
                 if (bit == '1') {
                     printf("Sequence detected at index %d\n", i);
-                    current = S1; // Overlap allowed
+                    current = S1; // Overlap allowe
                 } else current = S0;
                 break;
         }

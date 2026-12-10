@@ -16,7 +16,7 @@
 //     printf("Enter target: ");
 //     scanf("%d", &target);
 
-//     // Brute-force approach
+//     // Brute-force approac
 //     for(int i = 0; i < numSize; i++) {
 //         for(int j = i + 1; j < numSize; j++) {
 //             if(num[i] + num[j] == target) {
